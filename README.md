@@ -12,6 +12,20 @@ It also creates a table with the cars and the ratings which are put by the user.
 
 ## How to run it
 
+### With Docker
+
+You need Docker. Our image is on Docker Hub as `maruskinshere/team-16:v1`.
+
+```bash
+docker run -d --name things -p 8080:8000 maruskinshere/team-16:v1
+```
+
+Then open http://localhost:8080. Stop it with `docker stop things`, remove it with `docker rm things`.
+
+Or build it yourself from this repository: `docker build -t things:dev .`
+
+### Without Docker
+
 You need Python 3.10 or newer.
 
 ```bash
@@ -52,3 +66,5 @@ No real names: this repository is public. -->
 ## Use of AI
 
 AI helped us to change the code in the template to adapt the app to our idea
+
+- 2026-12-09: sshieru, Claude, used for a first version of docs/container.md and the Docker part of "How to run it" in README.md, checked by reading it against our Dockerfile and running the docker command from the README
